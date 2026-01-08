@@ -1,0 +1,3 @@
+-- Deprecated: use hack.sql instead.
+-- Keep this file only as a pointer so older instructions/scripts don't break.
+-- Update schema changes in: hack.sql
